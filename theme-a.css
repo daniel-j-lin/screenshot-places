@@ -1,0 +1,71 @@
+:root{color:#344135;background:#f8f5ee;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif}
+body{background:#f8f5ee;color:#344135}
+
+/* Landing: a personal travel notebook with one warm action colour. */
+.landing{background:#eee7d7;color:#344135}
+.landing-nav{border-bottom:1px solid #d6cbb8;padding:20px 0}
+.brand{font-family:Georgia,"Noto Serif TC",serif;font-size:1.45rem;letter-spacing:-.05em;color:#344135}
+.landing #lang{background:#f8f5ee;color:#344135;border:1px solid #a99e8b;border-radius:5px}
+.landing-content{padding:58px 0 75px}
+.eyebrow{color:#786a54;letter-spacing:0}
+.hero-copy h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:600;letter-spacing:-.06em;line-height:1.13}
+.hero-lead{color:#526351}
+.copy-prompt{background:#b76b50;color:#fff;border-radius:6px}
+.outline-link{color:#95573f;border-color:#b76b50;border-radius:6px}
+.usage-note{color:#776f60}
+.copy-status{color:#93533c}
+.hero-art{background:#f9f5ec;color:#344135;border:1px solid #d7cbb6;border-radius:4px;transform:rotate(-1.5deg);box-shadow:10px 11px 0 #dcd1bc}
+.art-top{border-bottom-color:#d8cdbb}
+.art-dot{background:#b76b50}
+.art-line{background:#fffdf8;border-color:#e3d8c8;border-radius:3px}
+.art-line b{background:#e6ecdf;color:#405948;border-radius:3px}
+.art-foot{color:#776f60}
+
+/* Explanation and the three language-specific photographs of the live UI. */
+.showcase{background:#f8f5ee;color:#344135}
+.section-copy h2,.prompt-panel h3{font-family:Georgia,"Noto Serif TC",serif;font-weight:600;letter-spacing:-.045em}
+.section-copy p,.feature p,.prompt-panel p{color:#596859}
+.visual-pair figcaption{color:#776f60}
+.mock-screen,.actual-frame{background:#fffdf8;border:1px solid #d7cbb6;border-radius:4px;box-shadow:4px 5px 0 #e9e0d0}
+.mock-header{border-bottom-color:#ded3c1}
+.mock-header span,.mock-label{color:#806e59}
+.mock-post{background:#eee7d7;color:#465247;border-radius:4px}
+.mock-comment{border-top-color:#e8dfd2;color:#465247}
+.mock-avatar{background:#ded3c1}
+.actual-frame{background:#eae2d3}
+.feature{border-top:2px solid #b76b50}
+.prompt-panel{background:#eee7d7;border:1px solid #d7cbb6;border-radius:4px}
+.prompt-panel .copy-prompt{background:#b76b50;color:#fff}
+.prompt-source{color:#99573f}
+.fallback textarea{border-color:#b7a894;border-radius:4px;color:#344135;background:#fffdf8}
+
+/* The working place list uses the same paper and route colours. */
+#list{background:#eee7d7;color:#344135;border-top:1px solid #d6cbb8}
+#list h1{font-family:Georgia,"Noto Serif TC",serif;font-weight:600;letter-spacing:-.05em}
+#summary{color:#736a5c}
+#progressText{color:#465a49}
+#progress{background:#d8cdb9}
+#progress span{background:#b76b50}
+main.wrap{background:#f8f5ee}
+.filters input,.filters select{background:#fffdf8;color:#344135;border:1px solid #d8cbb7;border-radius:5px}
+.filters input::placeholder{color:#7e8275}
+.tabs{gap:22px;border-bottom:1px solid #d8cbb7}
+.tabs button,.tabs button.active{flex:0 1 auto;min-height:41px;padding:0 0 9px;border:0;border-radius:0;background:transparent;color:#82796b}
+.tabs button.active{border-bottom:2px solid #b76b50;color:#344135;font-weight:700}
+.card{background:#fffdf8;border:1px solid #ded3c1;border-radius:4px;box-shadow:3px 4px 0 #e9e0d0}
+.card h2{letter-spacing:-.025em}
+.meta{color:#697466}
+.address{color:#465a49}
+.note{color:#95644c}
+.actions .primary{background:transparent;color:#99573f;border:1px solid #b76b50}
+.secondary{background:#e6ecdf;color:#405d45;border-radius:7px}
+.empty,.review{background:#fffdf8;border:1px solid #ded3c1;border-radius:4px}
+.review h2{font-family:Georgia,"Noto Serif TC",serif}
+footer{background:#fffaf1;border-top:1px solid #d8cbb7;box-shadow:0 -5px 18px #493e3114}
+.foot a{background:#b76b50;color:#fff;border-radius:6px}
+.foot span{color:#465247}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #95644c;outline-offset:3px}
+
+@media(max-width:760px){.landing-content{padding:44px 0 63px}.hero-art{transform:rotate(-1.5deg);margin-right:12px}}
+@media(max-width:430px){.hero-copy h2{font-size:2.3rem}.landing-inner,.showcase-inner{padding-left:20px;padding-right:20px}.hero-art{max-width:300px}}
+@media(min-width:361px) and (max-width:400px){.actions>*{width:auto}.actions .primary{flex:1}.actions .secondary{flex:1}}
